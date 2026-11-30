@@ -1,3 +1,5 @@
+![Banner](./.github/banner.svg)
+
 # ⛩️ 分散おみくじAPI - `jinjya-api`
 
 ## 概要
@@ -305,3 +307,7 @@ npm run deploy
 - 開発者: [eightman](https://github.com/eightman999)
 - ドメイン: `bakasekai.net`（Cloudflare Workers / Pagesで運用）
 - リポジトリ: [jinjya-api](https://github.com/eightman999/jinjya-api)
+
+---
+
+**Sponsor:** If this project is useful to you, consider [sponsoring @eightman999](https://github.com/sponsors/eightman999).
